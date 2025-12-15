@@ -1,0 +1,10 @@
+pandas
+polars
+xgboost
+hyperopt
+seaborn
+numpy
+matplotlib
+tqdm
+scikit-learn
+torch
